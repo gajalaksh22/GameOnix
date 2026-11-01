@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GameOnix - Sign in</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<div class="login">
+  <section class="left">
+    <div id="brand"></div>
+    <h1>Turn Your<br>Ideas into<br><span class="grad">Playable Games</span></h1>
+    <p>Describe your game idea, and let AI bring it to life.<br>Create. Play. Iterate. Instantly.</p>
+    <div class="feats">
+      <div class="feat"><span class="bx" id="f1"></span><span>AI-Powered<br>Game Creation</span></div>
+      <div class="feat"><span class="bx" id="f2"></span><span>Multiple<br>Game Genres</span></div>
+      <div class="feat"><span class="bx" id="f3"></span><span>Play Instantly<br>in Browser</span></div>
+    </div>
+    <svg class="scene" viewBox="0 0 700 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <defs>
+        <radialGradient id="glowx" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#52e0ff" stop-opacity=".9"/><stop offset="1" stop-color="#52e0ff" stop-opacity="0"/></radialGradient>
+        <linearGradient id="isl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f5d3a"/><stop offset="1" stop-color="#1a1f3f"/></linearGradient>
+        <linearGradient id="pad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2f55"/><stop offset="1" stop-color="#0d1030"/></linearGradient>
+      </defs>
+      <circle cx="610" cy="70" r="46" fill="#7a6bd8" opacity=".35"/>
+      <g fill="#fff" opacity=".8"><circle cx="80" cy="40" r="1.6"/><circle cx="200" cy="90" r="1.2"/><circle cx="330" cy="30" r="1.6"/><circle cx="450" cy="110" r="1.2"/><circle cx="560" cy="150" r="1.4"/><circle cx="120" cy="170" r="1.2"/></g>
+      <!-- far islands -->
+      <g opacity=".55"><path d="M430 190 h120 l-14 34 h-92z" fill="#2a2a60"/><path d="M450 190 l10-34 l10 34z M470 190 l12-48 l12 48z" fill="#3a3a7a"/></g>
+      <!-- main floating island with castle -->
+      <g transform="translate(300 150)">
+        <path d="M0 80 q80-30 220-6 l-18 60 q-30 40-70 70 q-10-34-40-52 q-50-20-92-72z" fill="url(#isl)"/>
+        <path d="M0 80 q80-30 220-6 q-70-20-120-20 q-60 0-100 26z" fill="#4b9a4c"/>
+        <g fill="#1e2250"><rect x="120" y="20" width="26" height="56"/><rect x="152" y="6" width="24" height="70"/><rect x="108" y="40" width="80" height="36"/></g>
+        <g fill="#ffb347"><rect x="130" y="40" width="5" height="9"/><rect x="160" y="30" width="5" height="9"/><rect x="146" y="56" width="5" height="9"/></g>
+        <path d="M118 20 l15-22 l15 22z M150 6 l14-24 l14 24z" fill="#5a4bd0"/>
+      </g>
+      <!-- cliff -->
+      <path d="M0 330 q60-30 130-30 q60 0 110 30 l-20 90 H0z" fill="#10163a"/>
+      <path d="M0 330 q60-30 130-30 q60 0 110 30 q-60-14-120-14 q-70 0-120 14z" fill="#3a7a45"/>
+      <!-- gamepad -->
+      <g transform="translate(60 245) rotate(-8)">
+        <path d="M30 20 h180 q40 0 54 40 l26 72 q10 30-14 36 q-26 6-40-18 l-14-26 H66 l-14 26 q-14 24-40 18 q-24-6-14-36 l26-72 q14-40 54-40" transform="translate(-10 0)" fill="url(#pad)" stroke="#3b4690" stroke-width="2"/>
+        <circle cx="130" cy="70" r="62" fill="url(#glowx)"/>
+        <circle cx="130" cy="70" r="30" fill="#0a0f2c" stroke="#52e0ff" stroke-width="2"/>
+        <path d="M117 56 L143 84 M143 56 L117 84" stroke="#52e0ff" stroke-width="7" stroke-linecap="round"/>
+        <g fill="#1a2250" stroke="#4a58b0" stroke-width="1.5"><rect x="44" y="64" width="12" height="34" rx="3"/><rect x="33" y="75" width="34" height="12" rx="3"/></g>
+        <g fill="#ff5d7a"><circle cx="200" cy="64" r="7"/></g><g fill="#52e0ff"><circle cx="218" cy="78" r="7"/></g><g fill="#ffd34d"><circle cx="200" cy="92" r="7"/></g><g fill="#8b5cf6"><circle cx="182" cy="78" r="7"/></g>
+      </g>
+    </svg>
+  </section>
+
+  <section class="right">
+    <form class="lcard" id="form" novalidate>
+      <h2 id="title">Welcome Back</h2>
+      <p class="sub" id="sub">Sign in to continue to GameOnix</p>
+
+      <div id="nameRow" hidden>
+        <label for="name">Name</label>
+        <div class="lfield"><span id="iName"></span><input id="name" type="text" placeholder="Your name" autocomplete="name"></div>
+      </div>
+      <label for="email">Email</label>
+      <div class="lfield"><span id="iMail"></span><input id="email" type="email" placeholder="Enter your email" autocomplete="email"></div>
+      <label for="password">Password</label>
+      <div class="lfield"><span id="iLock"></span><input id="password" type="password" placeholder="Enter your password" autocomplete="current-password"><button type="button" id="eye" aria-label="Show password"></button></div>
+      <a class="forgot" id="forgot" href="#">Forgot password?</a>
+
+      <button class="submit" id="submit" type="submit"><span id="stext">Sign In</span><span id="sarrow">→</span></button>
+      <div class="err" id="err" role="alert"></div>
+
+      <div class="or">OR</div>
+      <button class="social" type="button" data-social="Google">
+        <svg width="22" height="22" viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.5 5.4 2.6 13.2l7.9 6.1C12.4 13.6 17.7 9.5 24 9.5z"/><path fill="#4285F4" d="M46.1 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.4c-.5 2.9-2.2 5.3-4.6 6.9l7.4 5.7c4.3-4 6.9-9.9 6.9-17.1z"/><path fill="#FBBC05" d="M10.5 28.7c-.5-1.4-.8-3-.8-4.7s.3-3.200.8-4.700l-7.900-6.100C.9 16.500 0 20.100 0 24s.9 7.500 2.600 10.800l7.900-6.100z"/><path fill="#34A853" d="M24 48c6.500 0 11.900-2.100 15.900-5.800l-7.400-5.700c-2.100 1.400-4.800 2.300-8.500 2.300-6.300 0-11.600-4.100-13.500-9.800l-7.900 6.100C6.500 42.600 14.600 48 24 48z"/></svg>
+        Continue with Google
+      </button>
+      <button class="social" type="button" data-social="GitHub">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="#111"><path d="M12 .5a11.5 11.5 0 00-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.300-1.700-1.300-1.700-1-.7.1-.7.1-.7 1.200.1 1.800 1.200 1.800 1.200 1 1.800 2.800 1.300 3.400 1 .1-.8.4-1.300.7-1.600-2.600-.3-5.300-1.300-5.300-5.700 0-1.300.5-2.300 1.200-3.100-.1-.3-.5-1.500.1-3.100 0 0 1-.3 3.200 1.200a11 11 0 015.800 0c2.200-1.500 3.200-1.200 3.200-1.200.6 1.600.2 2.800.1 3.100.8.8 1.200 1.800 1.200 3.100 0 4.400-2.700 5.400-5.300 5.700.4.4.8 1.100.8 2.200v3.200c0 .3.2.7.8.6A11.500 11.500 0 0012 .5z"/></svg>
+        Continue with GitHub
+      </button>
+      <div class="swap"><span id="swapText">Don't have an account?</span> <a id="swap">Sign up</a></div>
+    </form>
+  </section>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+<script src="/assets/ui.js"></script>
+<script>
+const $ = (id) => document.getElementById(id);
+$('brand').innerHTML = logoHTML();
+$('f1').innerHTML = ic('sparkle', 22);
+$('f2').innerHTML = ic('gamepad', 22);
+$('f3').innerHTML = ic('bolt', 22);
+$('iName').innerHTML = ic('user', 20);
+$('iMail').innerHTML = ic('mail', 20);
+$('iLock').innerHTML = ic('lock', 20);
+$('eye').innerHTML = ic('eye', 20);
+
+let mode = 'login';
+function toast(m) { const t = $('toast'); t.textContent = m; t.classList.add('show'); clearTimeout(toast.t); toast.t = setTimeout(() => t.classList.remove('show'), 2600); }
+
+function render() {
+  const reg = mode === 'register';
+  $('nameRow').hidden = !reg;
+  $('title').textContent = reg ? 'Create Your Account' : 'Welcome Back';
+  $('sub').textContent = reg ? 'Sign up to start building games with AI' : 'Sign in to continue to GameOnix';
+  $('stext').textContent = reg ? 'Create Account' : 'Sign In';
+  $('swapText').textContent = reg ? 'Already have an account?' : "Don't have an account?";
+  $('swap').textContent = reg ? 'Sign in' : 'Sign up';
+  $('forgot').hidden = reg;
+  $('password').autocomplete = reg ? 'new-password' : 'current-password';
+  $('err').textContent = '';
+}
+$('swap').onclick = () => { mode = mode === 'login' ? 'register' : 'login'; render(); };
+$('eye').onclick = () => { const p = $('password'); p.type = p.type === 'password' ? 'text' : 'password'; };
+$('forgot').onclick = (e) => { e.preventDefault(); toast('Password reset is not available in this demo.'); };
+document.querySelectorAll('[data-social]').forEach((b) => (b.onclick = () => toast(b.dataset.social + ' sign-in is not set up. Please use email.')));
+
+$('form').onsubmit = async (e) => {
+  e.preventDefault();
+  $('err').textContent = '';
+  const email = $('email').value.trim(), password = $('password').value, name = $('name').value.trim();
+  if (!/^\S+@\S+\.\S+$/.test(email)) return ($('err').textContent = 'Enter a valid email address.');
+  if (password.length < (mode === 'register' ? 8 : 1)) return ($('err').textContent = mode === 'register' ? 'Password must be at least 8 characters.' : 'Enter your password.');
+  if (mode === 'register' && !name) return ($('err').textContent = 'Enter your name.');
+  $('submit').disabled = true;
+  try {
+    const res = await fetch('/api/' + mode, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ name, email, password }) });
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok) throw new Error(data.error || 'Something went wrong');
+    location.href = '/studio';
+  } catch (err) {
+    $('err').textContent = err.message;
+  } finally {
+    $('submit').disabled = false;
+  }
+};
+render();
+</script>
+</body>
+</html>
